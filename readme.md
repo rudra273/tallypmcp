@@ -1,0 +1,1 @@
+this is a mcp server for tally Prime
